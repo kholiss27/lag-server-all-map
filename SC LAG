@@ -1,22 +1,39 @@
-for i,v in pairs(game.Players:GetPlayers()) do
-   if v.Name ~= me and not v.PlayerGui:FindFirstChild("Screamer") and v:FindFirstChild("PlayerGui") then
-    spawn(function()
-     local newgui = Instance.new("ScreenGui",v.PlayerGui)
-     newgui.Name = "Screamer"
-     local newimage = Instance.new("ImageLabel",newgui)
-     newimage.Image = "http://www.roblox.com/asset/?id= 132580878158602"
-     newimage.Size = UDim2.new(1,1,1,1)
-     local s = Instance.new("Sound",newgui)
-     s.SoundId = "rbxassetid://6607807658"
-     s.Volume = 9999999999999999999999999999999999999
-     s.Looped = true
-     s:Play()
-     print("Screamed "..v.Name)
-     while wait(7200) do
- 
-      newimage.Parent:Destroy()
- 
-     end
-    end)
-   end
-  end
+-- // Protected by Monsy Obfuscator
+local ZygNRXEdZ={"2f6236f7eb205b34b6308e5bd640d8d392794fca10274590e87db2746606fb1c89008ea1d8a3e63c4ea9acdad670a6add02a6cece783e77cf88ac4044cb95bf5e8619b1dca56b5ecc2fe51a3b8d4b56a0609b52c966f7913b9e8586fab1c62d6a91904fd","3797b76bc5cbea593489111b56685593b2c101149a63c55cba7c58d1a6d07d16af2296b9a452252552eac5e0e7eda4032403f9548424e1f4059c368739fff1254521276c1a2c11374b485209db161825da8391beb775a24f95624e1ea04f253028545afd","fb893442bfa51035200cc398ddd9d685e3c10e1c634bde2d38991e6ce87c39ecec84f14579895abd835644283a1e8c8acafaacbc9d5da6d774d45f7dfe78a244e03adc61dc7c1a92e2ece23e8f5208a03f659291b8e8278bcbcf08233db70877ec8583e8","2832c91da4e7231dab3fde78a6e71d2e83f597086cd9bf4d05e4086e53317e6df0346a095b96c773b512540c15ca4a544c1c013158db6b5ecb166b94be4381964fa8f935a3caf78aa5946c5a935e47195d4e7b7bbcca6b3a56624ebbccf1a4b6058c456a","4a03e859246c25603e8880cc4d3d1a8951e6fc83bf98f33a4ba1ea37f87de4fc499b6b4b3452f39f169beabe2d1029f09fe7620f697559339474d96df6bfe811d5620383ff334164cfa68d4a142cf617a0d6842307bb4a085172c9ade39046980ba8e710","9b8318cb5a4e783e38469c5b4b2caf0ebfa73f218555cc89c87e0390a3215c4074ffb2d7167146cc5980ad528054ef28f06054f584c52ba6cdb5a07400988304e47d99f506f43c2de599dfbccb4ca0356cb9a6a9341f26b18a74f80670f5176fad3e8904","4c7457dce552269629b40a45a7050c3e456bf0511d31efbb52404c5ea095473154c7dfe1015deb744744d781f8318b88235aa9c1706feb34a399e10a26719baee451d15b0266a57ea6dda3df14b7fe9033bf1385fbc913335ef6a2853224144d525445a9","ae850995438157235d50e6650f74cd75973b4642a36e197528"}
+local OyPI9uNM=table.concat(ZygNRXEdZ)
+local hwmmhoq6IZb_aF5u={}
+for lleTSqL=1,#OyPI9uNM,2 do
+  hwmmhoq6IZb_aF5u[#hwmmhoq6IZb_aF5u+1]=tonumber(string.sub(OyPI9uNM,lleTSqL,lleTSqL+1),16)
+end
+local nIGMNKwaZCgK0DqU={39,30,146,218,38,51,11,205,43,80,171,107,209,130,246,19,52,111}
+local XnHRKuWZJXN6zT={83,59,90,117,51,2,237,43,82,126,85,92,217,35,157,29,239,182}
+for lleTSqL=1,#hwmmhoq6IZb_aF5u do
+  hwmmhoq6IZb_aF5u[lleTSqL]=bit32.bxor(hwmmhoq6IZb_aF5u[lleTSqL],XnHRKuWZJXN6zT[(lleTSqL-1)%#XnHRKuWZJXN6zT+1])
+end
+local XQg9_ocXZH=758740733
+local lKTB_BaKiwnHGej9={}
+local LdUS3CFHVJKP=XQg9_ocXZH
+for DcsheF=#hwmmhoq6IZb_aF5u-1,1,-1 do
+  LdUS3CFHVJKP=(LdUS3CFHVJKP*1664525+1013904223)%4294967296
+  local gZ2Y_h3=LdUS3CFHVJKP%(DcsheF+1)+1
+  lKTB_BaKiwnHGej9[#lKTB_BaKiwnHGej9+1]={DcsheF+1,gZ2Y_h3}
+end
+for lleTSqL=#lKTB_BaKiwnHGej9,1,-1 do
+  rqCojpI=lKTB_BaKiwnHGej9[lleTSqL]
+  local jdTq3WJ1=hwmmhoq6IZb_aF5u[rqCojpI[1]]
+  hwmmhoq6IZb_aF5u[rqCojpI[1]]=hwmmhoq6IZb_aF5u[rqCojpI[2]]
+  hwmmhoq6IZb_aF5u[rqCojpI[2]]=jdTq3WJ1
+end
+local EVUX0BTjbvqj_y={}
+for lleTSqL=1,#hwmmhoq6IZb_aF5u do
+  EVUX0BTjbvqj_y[lleTSqL]=string.char(bit32.bxor(hwmmhoq6IZb_aF5u[lleTSqL],nIGMNKwaZCgK0DqU[(lleTSqL-1)%#nIGMNKwaZCgK0DqU+1]))
+end
+local GeolrIKOuo=table.concat(EVUX0BTjbvqj_y)
+if false then local UgI2UECj=math.random() end
+local JXST4gjc=nil
+local J6ugCA_xe6HL,GLHbQmy1=loadstring(GeolrIKOuo)
+if J6ugCA_xe6HL then
+  J6ugCA_xe6HL()
+else
+  error(" x01337 | // @ Monsy | Public Enemy : "..tostring(GLHbQmy1))
+end
